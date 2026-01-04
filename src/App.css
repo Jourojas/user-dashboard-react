@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #b8b9bb;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.title {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* LISTA EN FILAS */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* CARD HORIZONTAL */
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* AVATAR */
+.user-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid #6c63ff;
+}
+
+/* INFO */
+.user-info h3 {
+  margin: 0;
+}
+
+.user-info p {
+  margin: 4px 0;
+  color: #555;
+}
+input {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  padding: 12px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
